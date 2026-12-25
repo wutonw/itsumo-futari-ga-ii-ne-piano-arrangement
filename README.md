@@ -7,7 +7,7 @@
 TV 动画《魔法少女与恶曾是敌人。》片尾曲<br>
 钢琴独奏改编与制谱 [wutonw](https://github.com/wutonw)
 
-**[查看六页钢琴谱（PDF）](Itsumo-Futari-ga-Ii-ne-wutonw.pdf)**
+**[查看六页钢琴谱（PDF）](Itsumo-Futari-ga-Ii-ne-wutonw.pdf)**　·　[在 B 站试听](https://www.bilibili.com/video/BV1tVSYzjE8G/)
 
 [MuseScore](Itsumo-Futari-ga-Ii-ne-wutonw.mscz) · [MusicXML](Itsumo-Futari-ga-Ii-ne-wutonw.musicxml) · [MIDI](Itsumo-Futari-ga-Ii-ne-wutonw.mid)
 
